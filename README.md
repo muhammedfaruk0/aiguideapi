@@ -6,7 +6,7 @@
 
 > **Hedef Kullanıcı:** Bu API, öğrencilerin, yazılımcıların ve bireysel kullanıcıların dijital abonelik servislerini ve aylık bulut giderlerini kategorilerine göre sorgulayıp yönetebildiği web ve mobil bütçe uygulamalarına yapılandırılmış veri hizmeti sunar.
 
-- **GitHub Repository:** https://github.com/muhammedfaruk0/aiguideapi
+- **GitHub Repository:** https://github.com/muhammedfaruk0/subtrackapi
 
 ---
 
