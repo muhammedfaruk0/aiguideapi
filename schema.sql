@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS abonelik (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    baslik TEXT NOT NULL,
+    aciklama TEXT NOT NULL,
+    bilgi TEXT NOT NULL,
+    aylik_ucret INTEGER,
+    olusturma TEXT DEFAULT CURRENT_TIMESTAMP
+);
